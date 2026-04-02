@@ -59,9 +59,9 @@ export class FavoriteButtonComponent {
           }
 
           if (!this.article.favorited) {
-            return this.articleService.unfavorite(this.article.slug);
-          } else {
             return this.articleService.favorite(this.article.slug);
+          } else {
+            return this.articleService.unfavorite(this.article.slug);
           }
         }),
         takeUntilDestroyed(this.destroyRef),

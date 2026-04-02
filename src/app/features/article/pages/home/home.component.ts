@@ -82,7 +82,7 @@ export default class HomeComponent implements OnInit {
     }
 
     // Only add page param if not page 1
-    if (page > 2) {
+    if (page > 1) {
       queryParams.page = page;
     }
 
