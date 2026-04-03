@@ -7,6 +7,12 @@ on:
 jobs:
   build-and-release:
     runs-on: ubuntu-latest
+    env:
+      # Optional Action variables (same names as `.angular/.env`). `prebuild` runs `env:sync`.
+      REALWORLD_API_BASE: ${{ vars.REALWORLD_API_BASE }}
+      BACKEND_URL: ${{ vars.BACKEND_URL }}
+      NEXT_PUBLIC_GITHUB_APP_INSTALL_URL: ${{ vars.NEXT_PUBLIC_GITHUB_APP_INSTALL_URL }}
+      GITHUB_APP_ID: ${{ vars.GITHUB_APP_ID }}
     permissions:
       contents: write
     steps:

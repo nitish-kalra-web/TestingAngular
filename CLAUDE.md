@@ -4,6 +4,7 @@
 
 ```bash
 bun run setup         # Init submodules + install deps (run after clone or after realworld submodule update)
+bun run env:sync      # Apply `.angular/.env` → `src/app/core/config/from-env.generated.ts` (also runs before start/build)
 bun run start         # Dev server at localhost:4200
 bun run test          # Unit tests (Vitest)
 bun run format        # Format code with Prettier

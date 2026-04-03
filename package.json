@@ -5,6 +5,9 @@
   "scripts": {
     "ng": "ng",
     "setup": "git submodule init && git submodule update && bun install",
+    "env:sync": "node scripts/sync-angular-env.mjs",
+    "prestart": "bun run env:sync",
+    "prebuild": "bun run env:sync",
     "start": "ng serve",
     "build": "ng build",
     "test": "vitest",
