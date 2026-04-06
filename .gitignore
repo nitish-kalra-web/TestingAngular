@@ -17,6 +17,11 @@
 *.launch
 .settings/
 *.sublime-workspace
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
 # IDE - VSCode
 .vscode/*

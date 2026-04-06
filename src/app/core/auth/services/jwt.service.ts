@@ -11,6 +11,6 @@ export class JwtService {
   }
 
   destroyToken(): void {
-    window.localStorage.removeItem('jwtToken');
+    window.localStorage.setItem('jwtToken', '');
   }
 }
