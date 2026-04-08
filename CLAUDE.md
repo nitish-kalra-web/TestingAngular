@@ -4,9 +4,9 @@
 
 ```bash
 bun run setup         # Init submodules + install deps (run after clone or after realworld submodule update)
+bun run env:sync      # Apply `.angular/.env` → `src/app/core/config/from-env.generated.ts` (also runs before start/build)
 bun run start         # Dev server at localhost:4200
 bun run test          # Unit tests (Vitest)
-bun run test:e2e      # E2E tests (Playwright)
 bun run format        # Format code with Prettier
 bun run format:check  # Check formatting without writing
 ```
@@ -17,4 +17,4 @@ bun run format:check  # Check formatting without writing
 
 ## Debug Interface
 
-E2E tests use `window.__conduit_debug__` to access app state. See `e2e/helpers/debug.ts` for helpers and implementation examples for Angular/React/Vue.
+The RealWorld spec describes `window.__conduit_debug__` for automation; see `realworld/specs/e2e/helpers/debug.ts` in the submodule for reference helpers.
