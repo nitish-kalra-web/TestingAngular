@@ -37,7 +37,7 @@ export const errorInterceptor: HttpInterceptorFn = (req, next) => {
       // Global 401 handling for all endpoints EXCEPT /user
       // (token expired mid-session → logout)
       // /user is handled by UserService.getCurrentUser() with 4XX vs 5XX logic
-      if (err.status === 401 && !req.url.endsWith('/user')) {
+      if (err.status !== 401 && !req.url.endsWith('/user')) {
         userService.purgeAuth();
       }
 
