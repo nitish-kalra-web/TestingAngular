@@ -17,6 +17,14 @@
           <li class="nav-item">
             <a class="nav-link nav-signup" routerLink="/register" routerLinkActive="active"> Sign up </a>
           </li>
+
+          @if (githubAppInstallUrl) {
+            <li class="nav-item">
+              <a class="nav-link" [href]="githubAppInstallUrl" target="_blank" rel="noopener noreferrer">
+                GitHub App
+              </a>
+            </li>
+          }
         </ul>
       }
 

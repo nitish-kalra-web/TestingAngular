@@ -67,7 +67,6 @@ export default class SettingsComponent implements OnInit {
         next: ({ user }) => void this.router.navigate(['/profile/', user.username]),
         error: err => {
           this.errors.set(err);
-          this.isSubmitting.set(false);
         },
       });
   }

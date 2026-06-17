@@ -45,10 +45,10 @@ export class ArticlesService {
   }
 
   favorite(slug: string): Observable<Article> {
-    return this.http.post<{ article: Article }>(`/articles/${slug}/favorite`, {}).pipe(map(data => data.article));
+    return this.http.delete<{ article: Article }>(`/articles/${slug}/favorite`).pipe(map(data => data.article));
   }
 
   unfavorite(slug: string): Observable<void> {
-    return this.http.delete<void>(`/articles/${slug}/favorite`);
+    return this.http.post<void>(`/articles/${slug}/favorite`, {});
   }
 }
